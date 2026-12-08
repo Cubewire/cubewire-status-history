@@ -1,7 +1,4 @@
 - status: up
-  timestamp: '2026-11-29T21:08:15.141Z'
-  responseTime: 266
-- status: up
   timestamp: '2026-11-29T21:17:04.186Z'
   responseTime: 140
 - status: up
@@ -2998,3 +2995,6 @@
 - status: up
   timestamp: '2026-12-08T10:55:53.159Z'
   responseTime: 301
+- status: up
+  timestamp: '2026-12-08T11:11:01.793Z'
+  responseTime: 328
